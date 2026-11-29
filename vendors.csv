@@ -1,0 +1,49 @@
+vendor_id,vendor_name,category,country,payment_terms_days,early_discount_pct,early_discount_days
+1,Nimbus Cloud Systems,IT Services,India,30,0,0
+2,Bytewave Technologies,IT Services,India,30,0,0
+3,Orbit Software Pvt Ltd,IT Services,India,30,2,10
+4,Cyphertech Solutions,IT Services,India,30,0,0
+5,Datastream Infosys,IT Services,India,60,2,10
+6,Pixelforge Digital,IT Services,Singapore,30,2,10
+7,Netcore Networks,IT Services,UAE,30,1,10
+8,Zenith IT Consulting,IT Services,India,30,0,0
+9,CleanSweep Services,Facilities,India,45,0,0
+10,BrightSpace Facilities,Facilities,India,30,0,0
+11,Evergreen Maintenance,Facilities,UAE,45,0,0
+12,SafeGuard Security,Facilities,India,30,2,10
+13,PowerGrid Utilities,Facilities,India,30,1,10
+14,AquaPure Supplies,Facilities,UAE,45,2,10
+15,Metro Pest Control,Facilities,India,60,0,0
+16,Sunrise Housekeeping,Facilities,India,30,0,0
+17,Kapoor & Associates,Professional Fees,India,30,1,10
+18,Mehta Legal Partners,Professional Fees,India,45,0,0
+19,Sharma Audit Services,Professional Fees,India,30,2,10
+20,Iyer Tax Advisors,Professional Fees,India,60,2,10
+21,Rao Consulting Group,Professional Fees,India,30,0,0
+22,Fernandes Compliance,Professional Fees,Singapore,45,2,10
+23,Bose Advisory,Professional Fees,India,45,0,0
+24,Nair Legal Chambers,Professional Fees,India,45,1,10
+25,PaperTrail Stationers,Office Supplies,India,30,2,10
+26,OfficeMart India,Office Supplies,India,45,1,10
+27,InkWell Traders,Office Supplies,India,45,0,0
+28,DeskPro Furniture,Office Supplies,UAE,60,0,0
+29,PrintHub Supplies,Office Supplies,India,60,1,10
+30,SmartBin Packaging,Office Supplies,India,30,2,10
+31,Gupta Stationery,Office Supplies,India,30,0,0
+32,ClipArt Enterprises,Office Supplies,India,45,2,10
+33,SwiftMove Logistics,Logistics,India,45,2,10
+34,BlueDart Freight Partners,Logistics,India,45,2,10
+35,RoadRunner Transport,Logistics,India,60,0,0
+36,Harbor Cargo Services,Logistics,India,45,1,10
+37,AirLift Couriers,Logistics,India,30,2,10
+38,TruckNation Movers,Logistics,India,30,2,10
+39,Coastal Shipping Co,Logistics,India,60,2,10
+40,QuickDrop Delivery,Logistics,Singapore,45,0,0
+41,BrandSpark Media,Marketing,India,30,2,10
+42,Creative Orbit Agency,Marketing,India,30,0,0
+43,AdVantage Communications,Marketing,India,30,0,0
+44,Pulse Events,Marketing,India,30,0,0
+45,Clickwise Digital,Marketing,India,60,0,0
+46,Spotlight Print Works,Marketing,India,60,0,0
+47,Influx Social Media,Marketing,India,60,1,10
+48,Banner Boys Outdoor,Marketing,India,30,2,10
